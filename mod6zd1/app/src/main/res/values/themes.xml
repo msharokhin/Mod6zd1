@@ -1,0 +1,6 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Правильный родитель для Material 3 -->
+    <style name="Theme.Module6Task1" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Ваши цвета здесь -->
+    </style>
+</resources>
